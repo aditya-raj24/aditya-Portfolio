@@ -23,11 +23,7 @@ const About = () => {
             <span className="text-white">I am a </span>
             <span className="text-[#8245ec]">
               <Typewriter
-                words={[
-                  "Frontend Developer",
-                  "App Developer",
-                  "Coder",
-                ]}
+                words={["Frontend Developer", "App Developer", "Coder"]}
                 loop={true}
                 cursor
                 cursorStyle="|"
@@ -39,11 +35,13 @@ const About = () => {
           </h3>
 
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am a full-stack developer with over 2 years of experience in
-            building scalable web applications. Skilled in both front-end and
-            back-end development, I specialize in the MERN stack and other
-            modern technologies to create seamless user experiences and
-            efficient solutions.
+            I am a frontend developer who has completed a remote internship at
+            Skillbit Technologies, where I worked on building and improving web
+            applications. Skilled in front-end development with React.js, HTML,
+            CSS, and JavaScript, I also have exposure to back-end technologies
+            through the MERN stack. I focus on creating responsive,
+            user-friendly interfaces and delivering efficient solutions using
+            modern web technologies.
           </p>
 
           <a
@@ -56,7 +54,7 @@ const About = () => {
               boxShadow: "0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec",
             }}
           >
-              DOWNLOAD RESUME
+            DOWNLOAD RESUME
           </a>
         </div>
 
