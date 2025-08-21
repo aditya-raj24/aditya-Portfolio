@@ -8,5 +8,5 @@ export default defineConfig({
     tailwindcss(),
     react(),
   ],
-  base:"/aditya-portfolio",
+  base:"/aditya-Portfolio",
 });
